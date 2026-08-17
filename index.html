@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>RM Pro Max</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box;font-family:Arial,Tahoma,sans-serif}
+html{scroll-behavior:smooth}
+body{min-height:100vh;background:radial-gradient(circle at top right,#123b5d 0%,transparent 35%),radial-gradient(circle at bottom left,#063d35 0%,transparent 30%),#06101c;color:#fff}
+nav{width:100%;padding:20px 8%;display:flex;justify-content:space-between;align-items:center;background:rgba(4,13,25,.8);backdrop-filter:blur(15px);border-bottom:1px solid rgba(255,255,255,.08);position:sticky;top:0;z-index:1000}
+.logo{font-size:28px;font-weight:800;letter-spacing:1px}.logo span{color:#00d084}
+nav a{color:#d7dce1;text-decoration:none;margin-right:25px;font-size:15px;transition:.3s}nav a:hover{color:#00d084}
+.hero{min-height:85vh;display:flex;justify-content:center;align-items:center;text-align:center;padding:70px 20px}
+.hero-content{max-width:850px}.badge{display:inline-block;padding:8px 18px;margin-bottom:25px;border-radius:50px;background:rgba(0,208,132,.1);border:1px solid rgba(0,208,132,.3);color:#00d084;font-size:14px}
+.hero h1{font-size:65px;font-weight:900;margin-bottom:20px}.hero h1 span{color:#00d084}
+.hero p{color:#b9c3ce;font-size:19px;line-height:1.9;max-width:700px;margin:auto;margin-bottom:40px}
+.contact-box{max-width:600px;margin:auto;padding:35px;background:rgba(255,255,255,.055);border:1px solid rgba(255,255,255,.1);border-radius:25px;backdrop-filter:blur(15px);box-shadow:0 20px 70px rgba(0,0,0,.4)}
+.contact-box h2{font-size:27px;margin-bottom:10px}.contact-box>p{color:#9eaab6;margin-bottom:25px;font-size:15px}
+.whatsapp-card{display:flex;align-items:center;justify-content:space-between;gap:15px;padding:18px;margin-top:15px;background:rgba(0,0,0,.2);border:1px solid rgba(255,255,255,.08);border-radius:16px;transition:.3s}
+.whatsapp-card:hover{transform:translateY(-3px);border-color:rgba(0,208,132,.4);background:rgba(0,208,132,.05)}
+.number-info{display:flex;align-items:center;gap:13px}.whatsapp-icon{width:48px;height:48px;display:flex;align-items:center;justify-content:center;border-radius:50%;background:#00d084;color:#06101c;font-size:24px}
+.number-info h3{font-size:16px;margin-bottom:5px}.number-info p{color:#9ca8b3;font-size:14px;direction:ltr}
+.whatsapp-btn{padding:12px 18px;border:none;border-radius:10px;background:#00d084;color:#06101c;font-size:14px;font-weight:bold;cursor:pointer;transition:.3s;white-space:nowrap}
+.whatsapp-btn:hover{background:#00e894;transform:scale(1.04);box-shadow:0 8px 25px rgba(0,208,132,.25)}
+.features{padding:90px 8%;background:rgba(0,0,0,.15)}.features-title{text-align:center;font-size:38px;margin-bottom:50px}.features-title span,.about h2 span{color:#00d084}
+.features-container{max-width:1100px;margin:auto;display:grid;grid-template-columns:repeat(3,1fr);gap:25px}
+.feature{padding:35px 25px;text-align:center;background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.08);border-radius:20px;transition:.3s}
+.feature:hover{transform:translateY(-8px);border-color:rgba(0,208,132,.35)}.feature-icon{font-size:42px;margin-bottom:18px}.feature h3{font-size:21px;margin-bottom:12px}.feature p{color:#a9b4be;font-size:14px;line-height:1.8}
+.about{padding:90px 8%;text-align:center}.about-content{max-width:800px;margin:auto}.about h2{font-size:38px;margin-bottom:20px}.about p{color:#aeb8c2;line-height:2;font-size:16px}
+footer{padding:30px 20px;text-align:center;color:#7f8b96;border-top:1px solid rgba(255,255,255,.07)}footer span{color:#00d084;font-weight:bold}
+@media(max-width:768px){nav{padding:18px 5%}nav a{display:none}.hero{min-height:auto;padding:70px 20px}.hero h1{font-size:43px}.hero p{font-size:16px}.contact-box{padding:25px 18px}.whatsapp-card{flex-direction:column;align-items:stretch}.number-info{justify-content:flex-start}.whatsapp-btn{width:100%}.features-container{grid-template-columns:1fr}.features-title,.about h2{font-size:30px}}
+</style>
+</head>
+<body>
+<nav>
+<div class="logo"><span>RM</span> Pro Max</div>
+<div>
+<a href="#home">الرئيسية</a>
+<a href="#contact">تواصل معنا</a>
+<a href="#services">خدماتنا</a>
+<a href="#about">عننا</a>
+</div>
+</nav>
+
+<section class="hero" id="home">
+<div class="hero-content">
+<div class="badge">Welcome to RM Pro Max</div>
+<h1><span>RM</span> Pro Max</h1>
+<p>أهلاً بيك في RM Pro Max. نقدم لك تجربة احترافية وخدمة مميزة مع إمكانية التواصل معنا مباشرة وبسهولة عن طريق WhatsApp.</p>
+
+<div class="contact-box" id="contact">
+<h2>تواصل معنا</h2>
+<p>اختار رقم WhatsApp للتواصل معنا مباشرة</p>
+
+<div class="whatsapp-card">
+<div class="number-info">
+<div class="whatsapp-icon">☎</div>
+<div><h3>WhatsApp</h3><p>01555807380</p></div>
+</div>
+<button class="whatsapp-btn" onclick="openWhatsApp('201555807380')">💬 تواصل الآن</button>
+</div>
+
+<div class="whatsapp-card">
+<div class="number-info">
+<div class="whatsapp-icon">☎</div>
+<div><h3>WhatsApp</h3><p>01125125252</p></div>
+</div>
+<button class="whatsapp-btn" onclick="openWhatsApp('201125125252')">💬 تواصل الآن</button>
+</div>
+</div>
+</div>
+</section>
+
+<section class="features" id="services">
+<h2 class="features-title">لماذا <span>RM Pro Max</span>؟</h2>
+<div class="features-container">
+<div class="feature"><div class="feature-icon">⚡</div><h3>سرعة في الخدمة</h3><p>نهتم بتقديم خدمة سريعة وسهلة بدون تعقيد وبأفضل تجربة ممكنة.</p></div>
+<div class="feature"><div class="feature-icon">🛠️</div><h3>خدمة احترافية</h3><p>نهتم بأدق التفاصيل ونحرص على تقديم مستوى احترافي في كل شيء.</p></div>
+<div class="feature"><div class="feature-icon">📱</div><h3>تواصل مباشر</h3><p>تقدر تتواصل معنا مباشرة عن طريق WhatsApp بكل سهولة.</p></div>
+</div>
+</section>
+
+<section class="about" id="about">
+<div class="about-content">
+<h2>عن <span>RM Pro Max</span></h2>
+<p>RM Pro Max هو المكان الذي يجمع بين الاحترافية والسرعة وسهولة التواصل. هدفنا هو تقديم تجربة مميزة لكل عميل والتواصل معه بطريقة سهلة ومباشرة.</p>
+</div>
+</section>
+
+<footer>© 2026 <span>RM Pro Max</span> — All Rights Reserved</footer>
+
+<script>
+function openWhatsApp(phone){
+const message="مرحباً RM Pro Max، أريد الاستفسار عن الخدمة.";
+window.open("https://wa.me/"+phone+"?text="+encodeURIComponent(message),"_blank");
+}
+</script>
+</body>
+</html>
